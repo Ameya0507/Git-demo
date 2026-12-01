@@ -1,2 +1,2 @@
 # Git-demo
-this a demo for git 
+this a demo for git.
